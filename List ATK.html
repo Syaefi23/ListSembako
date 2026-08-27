@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekap Sembako</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen p-4 md:p-8 flex justify-center items-start">
+
+    <div class="max-w-3xl w-full bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-100 mt-4 md:mt-10">
+        
+        <div class="bg-gradient-to-r from-blue-600 to-blue-500 p-6 md:p-8 text-white flex items-center justify-between">
+            <div>
+                <h1 class="text-2xl md:text-3xl font-bold flex items-center gap-3">
+                    <span class="text-4xl shadow-sm">🛒</span> Rekap Sembako
+                </h1>
+                <p class="mt-2 text-blue-100 text-sm md:text-base">Daftar inventaris ketersediaan barang kebutuhan pokok.</p>
+            </div>
+            <div class="hidden md:block">
+                <div class="bg-white/20 px-4 py-2 rounded-lg backdrop-blur-sm">
+                    <span class="block text-xs uppercase tracking-wider text-blue-100 font-semibold">Total Item</span>
+                    <span class="block text-2xl font-bold">12</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-50 text-slate-500 uppercase text-xs tracking-wider border-b border-slate-200">
+                        <th class="p-4 font-semibold w-16 text-center">No.</th>
+                        <th class="p-4 font-semibold">Nama Barang</th>
+                        <th class="p-4 font-semibold text-right sm:text-left">Jumlah</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">1</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-orange-50 p-2 rounded-xl border border-orange-100">🥫</span>
+                            <span class="font-semibold text-slate-700">Sardines kecil</span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">177 pcs</span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">2</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-orange-50 p-2 rounded-xl border border-orange-100">🥫</span>
+                            <span class="font-semibold text-slate-700">Sardines besar</span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">8 pcs</span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">3</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-yellow-50 p-2 rounded-xl border border-yellow-100">🧴</span>
+                            <span class="font-semibold text-slate-700">Minyak 1 L <span class="text-slate-400 font-normal ml-1">– Nutura</span></span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">60 pcs</span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">4</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-yellow-50 p-2 rounded-xl border border-yellow-100">🧴</span>
+                            <span class="font-semibold text-slate-700">Minyak 1 L <span class="text-slate-400 font-normal ml-1">– Trobos</span></span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">36 pcs</span>
+                        </td>
+                    </tr>
+
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">5</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-yellow-50 p-2 rounded-xl border border-yellow-100">🛍️</span>
+                            <span class="font-semibold text-slate-700">Minyak 1 L <span class="text-slate-400 font-normal ml-1">– plastik</span></span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">11 pcs</span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">6</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-yellow-50 p-2 rounded-xl border border-yellow-100">🛍️</span>
+                            <span class="font-semibold text-slate-700">Minyak 2 L <span class="text-slate-400 font-normal ml-1">– plastik</span></span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">30 pcs</span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">7</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-yellow-50 p-2 rounded-xl border border-yellow-100">🍾</span>
+                            <span class="font-semibold text-slate-700">Minyak 1 L <span class="text-slate-400 font-normal ml-1">– botol</span></span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">6 pcs</span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">8</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-slate-100 p-2 rounded-xl border border-slate-200">🧂</span>
+                            <span class="font-semibold text-slate-700">Gula 1 kg+-</span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">70 pcs</span>
+                        </td>
+                    </tr>
+
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">9</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-amber-50 p-2 rounded-xl border border-amber-100">🌾</span>
+                            <span class="font-semibold text-slate-700">Tepung</span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">40 pcs</span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">10</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-stone-50 p-2 rounded-xl border border-stone-200">🍚</span>
+                            <span class="font-semibold text-slate-700">Beras</span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-bold shadow-sm">65 Kg</span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">11</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-emerald-50 p-2 rounded-xl border border-emerald-100">🍵</span>
+                            <span class="font-semibold text-slate-700">Teh</span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">11 pcs</span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 transition-colors">
+                        <td class="p-4 text-center text-slate-400 font-medium">12</td>
+                        <td class="p-4 flex items-center gap-3 sm:gap-4">
+                            <span class="text-2xl sm:text-3xl bg-emerald-50 p-2 rounded-xl border border-emerald-100">🫖</span>
+                            <span class="font-semibold text-slate-700">Teh bubuk</span>
+                        </td>
+                        <td class="p-4 text-right sm:text-left">
+                            <span class="inline-flex items-center justify-center px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-bold shadow-sm">5 pcs</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="bg-slate-50 p-4 border-t border-slate-200 flex flex-col sm:flex-row justify-between items-center text-sm text-slate-500 gap-2">
+            <p>Terakhir diperbarui: <span class="font-medium text-slate-700">Hari ini</span></p>
+            <button onclick="window.print()" class="px-4 py-2 bg-white border border-slate-300 rounded-lg shadow-sm hover:bg-slate-50 hover:text-blue-600 transition-colors flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                Cetak Rekap
+            </button>
+        </div>
+    </div>
+
+</body>
+</html>
